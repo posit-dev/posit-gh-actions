@@ -18,6 +18,7 @@ jobs:
     # 22.04: known-good pairing of osslsigncode and the packaged PKCS11 engine.
     # Newer Ubuntu images have a known incompatibility in the PKCS#11 tooling.
     runs-on: ubuntu-22.04
+    timeout-minutes: 15
 
     env:
       # The _2026 suffix lives only in the secret names; the DigiCert tools
